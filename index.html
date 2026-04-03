@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Form (Styled)</title>
+
+<style>
+body {
+    background-color:gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100hv;
+}
+
+/* Form Container */
+#id1 {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Headings */
+#id1 b {
+    margin-bottom: 5px;
+}
+
+/* Input Fields */
+input, select {
+    padding: 10px;             
+    margin-bottom: 10px;        
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Focus Effect */
+input:focus, select:focus {
+    border-color: gray;
+    outline: none;
+}
+
+/* Gender & Hobbies Section */
+.section {
+    margin-bottom: 15px;
+}
+
+/* Button */
+input[type="submit"] {
+    background-color: gray;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+input[type="submit"]:hover {
+    background-color:grey;
+}
+</style>
+
+</head>
+<body>
+
+<div id="id1">
+
+<b style="border: 50px;text-decoration: double;">Student Registration Form</b>
+
+<b>Enter your Name:</b>
+<input type="text">
+
+<b>Enter Email:</b>
+<input type="email">
+
+<b>Enter Password:</b>
+<input type="password">
+
+<b>City:</b>
+<select name="City">
+<option>Islamabad</option>
+<option>Karachi</option>
+<option>Lahore</option>
+<option>Kashmir</option>
+</select>
+
+<div class="section">
+<b>Gender:</b><br>
+<label><input type="radio" name="Gender"> Male</label><br>
+<label><input type="radio" name="Gender"> Female</label>
+</div>
+
+<div class="section">
+<b>Hobbies:</b><br>
+<label><input type="checkbox"> Reading Books</label><br>
+<label><input type="checkbox"> Singing</label><br>
+<label><input type="checkbox"> Coding</label><br>
+<label><input type="checkbox"> Playing Cricket</label>
+</div>
+
+<input type="submit" value="Submit">
+
+</div>
+
+</body>
+</html>
